@@ -1,6 +1,6 @@
-# Aplicativo de Grimório de Hogwarts
+# Aplicativo Conversor de Moeda
 
-O aplicativo Android consulta a [Hogwarts API](https://hogwarts-api.com/) para buscar personagens e criaturas.
+O aplicativo Android mantém uma carteira virtual e consulta a [AwesomeAPI](https://docs.awesomeapi.com.br/api-de-moedas) para converter valores entre moedas.
 
 ## Integrantes
 
@@ -12,8 +12,9 @@ O aplicativo Android consulta a [Hogwarts API](https://hogwarts-api.com/) para b
 
 ## Funcionalidades
 
-- Menu principal com acesso às duas telas de busca.
-- Busca de personagens por parte do nome, com exibição de nome, espécie e casa.
-- Busca de criaturas pelo nome completo, com exibição de nome e imagem. Se a imagem estiver ausente ou falhar ao carregar, o app mostra uma imagem substituta e o aviso **Imagem indisponível**.
-- Validação do campo de busca, indicador de carregamento e mensagens para consultas sem resultado ou com erro de conexão.
+- Menu principal com acesso às telas de depósito, listagem de recursos e conversão.
+- Depósito em reais com saldo persistido no SQLite.
+- Listagem dos saldos em Real, Dólar, Euro, Bitcoin e Ethereum.
+- Conversão entre as cinco moedas com cotações da AwesomeAPI e atualização dos saldos de origem e destino.
+- Validação dos valores e do saldo disponível, indicador de carregamento e mensagens para erros de cotação, conexão ou acesso à carteira.
 
